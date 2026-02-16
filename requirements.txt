@@ -1,0 +1,11 @@
+fastapi==0.110.0
+uvicorn==0.29.0
+pydantic==2.7.1
+python-dotenv==1.0.1
+ollama
+langchain
+langchain-community
+chromadb
+sentence-transformers
+requests
+beautifulsoup4
